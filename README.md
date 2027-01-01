@@ -214,6 +214,13 @@ npm run build       # Production Next.js 15 build
 
 ---
 
+## Architecture Guides & Interactive Simulators
+
+- **Hybrid RAG Architecture Pillar:** [Architecting hybrid RAG: combining BM25, HNSW vectors, SQL filters and Cypher graphs](https://blogs.originchaindb.com/hybrid-bm25-vector-sql-and-graph-rag-architecture/)
+- **Interactive Recall & Sync-Drift Simulator:** [Four stitched databases vs. one unified multimodal engine](https://blogs.originchaindb.com/four-databases-vs-unified-multimodal-simulator/)
+- **Graph + Relational OLTP Guide:** [Unifying graph traversals and relational OLTP: running Bolt, OpenCypher and SQL together](https://blogs.originchaindb.com/unifying-graph-databases-and-relational-oltp-for-ai/)
+- **Zero-Signup Browser Playground:** [Run the 4-in-1 Hybrid GraphRAG RRF preset live](https://originchaindb.com/playground/?preset=hybrid-rrf&src=github-hybrid-graphrag)
+
 ## Learn More
 
 - **OriginChainDB Documentation:** [https://originchaindb.com/docs/](https://originchaindb.com/docs/)
